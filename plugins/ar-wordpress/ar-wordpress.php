@@ -2,14 +2,14 @@
 /**
  * Plugin Name: AR WordPress – Builder
  * Description: Adrenaline Race: bezpečná instalace prezentační vrstvy a vzorových dat na DEV.
- * Version: 0.1.0-beta.1
+ * Version: 0.1.0-beta.2
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Fresh Crackers
  * Text Domain: ar-wordpress
  */
 defined('ABSPATH') || exit;
-define('AR_BUILDER_VERSION', '0.1.0-beta.1');
+define('AR_BUILDER_VERSION', '0.1.0-beta.2');
 define('AR_BUILDER_DIR', __DIR__);
 
 /** No database/site changes on plugin activation. */
@@ -46,19 +46,44 @@ function ar_builder_insert_page($item) {
 function ar_builder_install_theme() {
     require_once ABSPATH . 'wp-admin/includes/file.php';
     $theme = wp_get_theme('ar-theme');
-    if ($theme->exists()) {
-        if ($theme->get('Version') !== AR_BUILDER_VERSION) return new WP_Error('ar_theme_version', 'AR Theme již existuje v jiné verzi. Aktualizuj ji samostatným ZIP balíčkem.');
-        return true;
+    $upgrade = $theme->exists();
+    if ($upgrade && $theme->get('Version') === AR_BUILDER_VERSION) return true;
+    // Only the known preceding AR release may be replaced automatically.
+    if ($upgrade && ($theme->get('Version') !== '0.1.0-beta.1' || $theme->get('Name') !== 'AR Theme')) {
+        return new WP_Error('ar_theme_version', 'Neznámá verze AR Theme. Aktualizuj ji samostatným ZIP balíčkem.');
     }
     if (get_filesystem_method() !== 'direct' || !WP_Filesystem()) return new WP_Error('ar_fs', 'WordPress nemá přímý zápis do themes. Nainstaluj samostatný ZIP AR Theme přes Vzhled → Šablony.');
     global $wp_filesystem;
     $dest = trailingslashit(get_theme_root()) . 'ar-theme';
-    if ($wp_filesystem->exists($dest)) return new WP_Error('ar_theme_dir', 'Složka ar-theme již existuje. Zkontroluj ji ručně.');
-    if (!$wp_filesystem->mkdir($dest, FS_CHMOD_DIR)) return new WP_Error('ar_mkdir', 'Nelze vytvořit složku šablony.');
-    $copied = copy_dir(AR_BUILDER_DIR . '/theme/ar-theme', $dest);
-    if (is_wp_error($copied)) return $copied;
-    wp_clean_themes_cache();
-    return wp_get_theme('ar-theme')->exists() ? true : new WP_Error('ar_theme', 'WordPress šablonu nerozpoznal.');
+    if (!$upgrade && $wp_filesystem->exists($dest)) return new WP_Error('ar_theme_dir', 'Složka ar-theme již existuje. Zkontroluj ji ručně.');
+    $token = wp_generate_uuid4();
+    $stage = $dest . '-stage-' . $token;
+    $backup_root = WP_CONTENT_DIR . '/upgrade';
+    $backup = $backup_root . '/ar-theme-backup-' . $token;
+    if (!$wp_filesystem->mkdir($stage, FS_CHMOD_DIR)) return new WP_Error('ar_mkdir', 'Nelze vytvořit dočasnou složku šablony.');
+    $copied = copy_dir(AR_BUILDER_DIR . '/theme/ar-theme', $stage);
+    if (is_wp_error($copied)) { $wp_filesystem->delete($stage, true); return $copied; }
+    if (!$wp_filesystem->is_file($stage . '/style.css') || !$wp_filesystem->is_file($stage . '/front-page.php')) {
+        $wp_filesystem->delete($stage, true);
+        return new WP_Error('ar_theme_package', 'Neúplný balíček šablony.');
+    }
+    if ($upgrade) {
+        if ((!$wp_filesystem->is_dir($backup_root) && !$wp_filesystem->mkdir($backup_root, FS_CHMOD_DIR)) || !$wp_filesystem->move($dest, $backup, false)) {
+            $wp_filesystem->delete($stage, true);
+            return new WP_Error('ar_theme_backup', 'Nelze zálohovat původní AR Theme. Zvol ruční aktualizaci ZIP.');
+        }
+    }
+    if (!$wp_filesystem->move($stage, $dest, false)) {
+        if ($upgrade && !$wp_filesystem->move($backup, $dest, false)) {
+            return new WP_Error('ar_theme_restore', 'Obnova šablony selhala. Původní složka je uchována v wp-content/upgrade/ar-theme-backup-*.');
+        }
+        $wp_filesystem->delete($stage, true);
+        return new WP_Error('ar_theme_move', 'Nelze přesunout novou šablonu.');
+    }
+    wp_clean_themes_cache(true);
+    $new = wp_get_theme('ar-theme');
+    if ($new->exists() && $new->get('Version') === AR_BUILDER_VERSION) return true;
+    return new WP_Error('ar_theme', 'WordPress nerozpoznal očekávanou verzi šablony. Případná záloha je v wp-content/upgrade.');
 }
 function ar_builder_create_menu($name, $entries, $pages) {
     $existing = wp_get_nav_menu_object($name);

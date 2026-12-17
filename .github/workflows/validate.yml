@@ -47,8 +47,8 @@ jobs:
         run: |
           set -x
           export WP_DIR="$RUNNER_TEMP/ar-wp"
-          python3 -m zipfile -l "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip"
-          python3 -m zipfile -e "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" "$WP_DIR/wp-content/plugins/"
+          python3 -m zipfile -l "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.2.zip"
+          python3 -m zipfile -e "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.2.zip" "$WP_DIR/wp-content/plugins/"
           ls -la "$WP_DIR/wp-content/plugins/ar-wordpress/"
           wp plugin list --path="$WP_DIR"
           wp plugin activate ar-wordpress --path="$WP_DIR"

@@ -1,5 +1,4 @@
 /* Fresh Design v1.0.0 — canonical theme tokens, loaded once by the host shell. */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 :root {
   --fc-font-family: Poppins, system-ui, sans-serif;
   --fc-color-primary: #9EC415;

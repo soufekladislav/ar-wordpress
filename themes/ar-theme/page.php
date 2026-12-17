@@ -37,7 +37,7 @@ case 'food': case 'snow': case 'zoo': case 'energy':
     ar_integrate(['food'=>'ar_jidelnicek','snow'=>'ar_hory','zoo'=>'ar_zoo','energy'=>'ar_kalkulacka'][$view]); ar_link('premium','Zpět na Premium','ar-text-link'); break;
 case 'shop':
     ar_hero('Adrenaline Shop','Výbava podle toho, co chceš dělat – turistika, kemping, sport a dobrodružství.','2026/09/woman-1836601_1280-jpg-1-1.webp');
-    if (class_exists('WooCommerce')) { ar_integrate('product_categories','number="12" columns="3" parent="0"'); ar_integrate('products','limit="8" columns="4"'); }
+    if (class_exists('WooCommerce')) { echo '<section class="ar-section"><h2>Nakupuj podle aktivity</h2>'; ar_gear_grid(); echo '</section><section class="ar-section"><h2>Doporučená výbava</h2>'; ar_integrate('products','limit="8" columns="4"'); echo '</section>'; }
     else echo '<p class="ar-notice">Obchod se zobrazí po aktivaci WooCommerce.</p>';
     break;
 default:

@@ -3,7 +3,7 @@ import zipfile,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'download'
 OUT.mkdir(exist_ok=True)
-VERSION='0.1.0-beta.1'
+VERSION='0.1.0-beta.2'
 def package(path, sources):
     with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for directory,prefix in sources:

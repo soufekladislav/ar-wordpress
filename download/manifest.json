@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "channel": "dev-beta",
   "requires_wordpress": "6.4",
   "requires_php": "7.4",
@@ -7,14 +7,14 @@
   "upstream_tree": "9f589053b841bc2f9736c600417b9438bd2fd956",
   "packages": [
     {
-      "file": "ar-wordpress-0.1.0-beta.1.zip",
-      "bytes": 23345,
-      "sha256": "b6fd4d1bac72609a467e904d2f358d222187632c214ec8b577522b908ea8fff6"
+      "file": "ar-wordpress-0.1.0-beta.2.zip",
+      "bytes": 828119,
+      "sha256": "cc99775f461b73231a17f25b655e3acd5fb55a16997347e3924844da3a7009a0"
     },
     {
-      "file": "ar-theme-0.1.0-beta.1.zip",
-      "bytes": 11992,
-      "sha256": "b62de31d5d8a0183dfbc3eb130cf4665539cfc4a76993670c4cdea0576e1f903"
+      "file": "ar-theme-0.1.0-beta.2.zip",
+      "bytes": 815458,
+      "sha256": "61309164f3acbc9daac5e78b477609cd648bc75ef2ec58818c52568bf99596e2"
     }
   ]
 }

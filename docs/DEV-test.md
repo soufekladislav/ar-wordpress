@@ -1,7 +1,7 @@
 # DEV test a mapování
 
 ## Co zůstává stejné
-WordPress, WooCommerce a pluginy Fresh Event, Fresh Community, Fresh Advisor, Fresh Affiliate. Téma se přepíná až výslovným spuštěním Builderu. Logo a obrázky jsou reference na veřejné URL z dodaných Elementor šablon / exportu WP; žádné hromadné kopírování uploads. Poppins, zelená #A0C527, růžová #E5175D, tmavá #111, světlá #F6F6F6. Na DEV mohou být obrázky nepřístupné při blokaci hotlinků; ověř před produkční migrací.
+WordPress, WooCommerce a pluginy Fresh Event, Fresh Community, Fresh Advisor, Fresh Affiliate. Téma se přepíná až výslovným spuštěním Builderu. Beta.2 používá optimalizované lokální kopie loga a 19 vybraných vlastních fotografií z dodaných Elementor šablon / exportu WP; žádné hromadné kopírování uploads. Poppins, zelená #A0C527, růžová #E5175D, tmavá #111, světlá #F6F6F6. Další náhledy článků mohou používat původní URL; ověř před produkční migrací.
 
 ## Mapování existujících cest a shortcodů
 | Stránka | Cesta | Napojení |
@@ -33,4 +33,4 @@ Neaktivní shortcody mají výslovný fallback. Existence shortcodu sama nepotvr
 - [ ] Změř Lighthouse/Core Web Vitals před a po; nepředpokládej zrychlení bez měření.
 
 ## Výsledky kontroly
-První CI kontrola PHP syntaxe, JavaScriptu a balíčků prošla. Automatizovaný WordPress smoke test v CI ověřuje čistou instalaci s WooCommerce, opakovaný import, zachování existující stránky, rollback a render titulky. Výsledek druhého CI běhu ověř v Actions. Ani úspěšný smoke test nenahrazuje test skutečných Fresh integrací a mobilu na AR DEV.
+Beta.1 prošla CI kontrolou PHP syntaxe, JavaScriptu a balíčků i WordPress smoke testem. Beta.2 rozšiřuje smoke test o aktualizaci známé předchozí verze a zálohu. Automatizovaný WordPress smoke test v CI ověřuje čistou instalaci s WooCommerce, opakovaný import, zachování existující stránky, rollback a render titulky. Výsledek beta.2 ověř v Actions. Ani úspěšný smoke test nenahrazuje test skutečných Fresh integrací a mobilu na AR DEV.

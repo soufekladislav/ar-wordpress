@@ -42,10 +42,23 @@ ar_smoke_assert(!is_wp_error($r),is_wp_error($r)?$r->get_error_message():'Repeat
 ar_smoke_assert((int)wp_count_posts('page')->publish===$count_pages,'Duplicate pages');
 ar_smoke_assert((int)wp_count_posts('post')->publish===$count_posts,'Duplicate posts');
 ar_smoke_assert((int)wp_count_posts('product')->publish===$count_products,'Duplicate products');
+// Simulate the installed preceding version and verify the update preserves its files in a backup.
+$style=get_theme_root().'/ar-theme/style.css';
+$css=file_get_contents($style);
+file_put_contents($style,str_replace(AR_BUILDER_VERSION,'0.1.0-beta.1',$css));
+file_put_contents(get_theme_root().'/ar-theme/ar-test-marker.txt','previous theme');
+wp_clean_themes_cache(true);
+$r=ar_builder_install(true);
+ar_smoke_assert(!is_wp_error($r),is_wp_error($r)?$r->get_error_message():'Upgrade failed');
+ar_smoke_assert(wp_get_theme('ar-theme')->get('Version')===AR_BUILDER_VERSION,'Theme upgrade version mismatch');
+ar_smoke_assert(!file_exists(get_theme_root().'/ar-theme/ar-test-marker.txt'),'Old marker in new theme');
+$backups=glob(WP_CONTENT_DIR.'/upgrade/ar-theme-backup-*/ar-test-marker.txt');
+ar_smoke_assert(!empty($backups),'Theme backup missing');
+ar_smoke_assert((int)wp_count_posts('product')->publish===$count_products,'Upgrade duplicated products');
 $r=ar_builder_restore();
 ar_smoke_assert(!is_wp_error($r),'Rollback failed');
 ar_smoke_assert(get_stylesheet()===$old_theme,'Rollback theme mismatch');
 ar_smoke_assert((int)get_option('page_on_front')===(int)$old_front,'Rollback front page mismatch');
 $r=ar_builder_install(true);
 ar_smoke_assert(!is_wp_error($r),'Reinstall failed');
-echo "OK: activation inert, install, Woo data, existing page preserved, repeat, rollback, reinstall\n";
+echo "OK: activation inert, install, Woo data, existing page preserved, repeat, beta.1 upgrade and backup, rollback, reinstall\n";
