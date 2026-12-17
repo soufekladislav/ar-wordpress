@@ -42,7 +42,11 @@ jobs:
           wp config set WP_ENVIRONMENT_TYPE development --path="$WP_DIR"
           wp core install --path="$WP_DIR" --url=http://127.0.0.1:8080 --title="AR DEV" --admin_user=ar-smoke --admin_password='test-not-production' --admin_email=dev@example.test --skip-email
           wp plugin install woocommerce --activate --path="$WP_DIR"
-          wp plugin install "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" --activate --path="$WP_DIR"
+          unzip -q "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" -d "$WP_DIR/wp-content/plugins/"
+          test -f "$WP_DIR/wp-content/plugins/ar-wordpress/ar-wordpress.php"
+          wp plugin activate ar-wordpress --path="$WP_DIR"
+          wp plugin is-active ar-wordpress --path="$WP_DIR"
+          wp plugin list --path="$WP_DIR"
           wp eval-file "$GITHUB_WORKSPACE/tests/wp-smoke.php" --path="$WP_DIR"
       - name: Render homepage
         run: |
