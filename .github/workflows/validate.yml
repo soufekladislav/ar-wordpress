@@ -41,13 +41,21 @@ jobs:
           wp config create --path="$WP_DIR" --dbname=wordpress --dbuser=root --dbpass=root --dbhost=127.0.0.1:3306
           wp config set WP_ENVIRONMENT_TYPE development --path="$WP_DIR"
           wp core install --path="$WP_DIR" --url=http://127.0.0.1:8080 --title="AR DEV" --admin_user=ar-smoke --admin_password='test-not-production' --admin_email=dev@example.test --skip-email
-          wp plugin install woocommerce --activate --path="$WP_DIR"
-          unzip -q "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" -d "$WP_DIR/wp-content/plugins/"
-          test -f "$WP_DIR/wp-content/plugins/ar-wordpress/ar-wordpress.php"
-          wp plugin activate ar-wordpress --path="$WP_DIR"
-          wp plugin is-active ar-wordpress --path="$WP_DIR"
+          wp plugin install woocommerce --path="$WP_DIR"
+          wp plugin activate woocommerce --path="$WP_DIR"
+      - name: Extract and activate AR Builder
+        run: |
+          set -x
+          export WP_DIR="$RUNNER_TEMP/ar-wp"
+          python3 -m zipfile -l "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip"
+          python3 -m zipfile -e "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" "$WP_DIR/wp-content/plugins/"
+          ls -la "$WP_DIR/wp-content/plugins/ar-wordpress/"
           wp plugin list --path="$WP_DIR"
-          wp eval-file "$GITHUB_WORKSPACE/tests/wp-smoke.php" --path="$WP_DIR"
+          wp plugin activate ar-wordpress --path="$WP_DIR"
+          wp plugin list --path="$WP_DIR"
+          wp eval 'if (!function_exists("ar_builder_is_dev")) { throw new Exception("AR Builder was not loaded"); } echo "AR Builder loaded\n";' --path="$WP_DIR"
+      - name: Run installer checks
+        run: wp eval-file "$GITHUB_WORKSPACE/tests/wp-smoke.php" --path="$RUNNER_TEMP/ar-wp"
       - name: Render homepage
         run: |
           cd "$RUNNER_TEMP/ar-wp"
