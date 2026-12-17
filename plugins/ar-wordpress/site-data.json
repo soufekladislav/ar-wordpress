@@ -1,0 +1,276 @@
+{
+  "version": "0.1.0-beta.1",
+  "pages": [
+    {
+      "slug": "homepage",
+      "title": "Adrenaline Race",
+      "view": "",
+      "content": ""
+    },
+    {
+      "slug": "ze-sveta-sportu",
+      "title": "Adrenaline Live",
+      "view": "live",
+      "content": ""
+    },
+    {
+      "slug": "udalosti",
+      "title": "Události",
+      "view": "events",
+      "content": ""
+    },
+    {
+      "slug": "app",
+      "title": "Komunita",
+      "view": "community",
+      "content": ""
+    },
+    {
+      "slug": "adrenaline-shop",
+      "title": "Adrenaline Shop",
+      "view": "shop",
+      "content": ""
+    },
+    {
+      "slug": "premium",
+      "title": "Premium",
+      "view": "premium",
+      "content": ""
+    },
+    {
+      "slug": "live-tv",
+      "title": "Adrenaline Live TV",
+      "view": "tv",
+      "content": ""
+    },
+    {
+      "slug": "pridat-udalost",
+      "title": "Přidat událost",
+      "view": "submit-event",
+      "content": ""
+    },
+    {
+      "slug": "jidelnicek",
+      "title": "Jídelníček",
+      "view": "food",
+      "content": ""
+    },
+    {
+      "slug": "hory",
+      "title": "Sněhové zpravodajství",
+      "view": "snow",
+      "content": ""
+    },
+    {
+      "slug": "zoo",
+      "title": "Adrenaline ZOO",
+      "view": "zoo",
+      "content": ""
+    },
+    {
+      "slug": "energeticka-kalkulacka",
+      "title": "Energetická kalkulačka",
+      "view": "energy",
+      "content": ""
+    },
+    {
+      "slug": "obchod",
+      "title": "Obchod",
+      "view": "shop",
+      "content": ""
+    },
+    {
+      "slug": "partneri",
+      "title": "Partneři",
+      "view": "",
+      "content": "<p>Spolupracujeme s lidmi a organizacemi, které pomáhají dostat lidi ven.</p><p>Na testovacím webu nejsou přeneseny aktuální partnerské nabídky.</p><p><a href=\"https://adrenalinerace.eu/partneri/\">Aktuální partneři</a></p>"
+    },
+    {
+      "slug": "pro-partnery",
+      "title": "Partnerský a affiliate program",
+      "view": "",
+      "content": "<h2>Nabídni své komunitě výhodu</h2><p>Propojujeme sportovní komunity a obchodní partnery. Odměnu lze podle dohody promítnout do výhody pro zákazníka.</p><p><a href=\"https://adrenalinerace.eu/pro-partnery/\">Informace o spolupráci</a></p>"
+    },
+    {
+      "slug": "kontakty",
+      "title": "Kontakty",
+      "view": "",
+      "content": "<p>Potřebuješ poradit nebo řešit spolupráci? <a href=\"https://adrenalinerace.eu/kontakty/\">Kontakty na Adrenaline Race</a>.</p>"
+    },
+    {
+      "slug": "vseobecne-obchodni-podminky",
+      "title": "Obchodní podmínky",
+      "view": "",
+      "content": "<p>Toto je testovací web. <a href=\"https://adrenalinerace.eu/vseobecne-obchodni-podminky/\">Aktuální obchodní podmínky na ostrém webu</a>.</p>"
+    },
+    {
+      "slug": "zasady-ochrany-osobnich-udaju",
+      "title": "Ochrana osobních údajů",
+      "view": "",
+      "content": "<p>Toto je testovací web. <a href=\"https://adrenalinerace.eu/zasady-ochrany-osobnich-udaju/\">Informace o ochraně osobních údajů na ostrém webu</a>.</p>"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "madeira-po-levadach-tri-dechberouci-trasy-ktere-si-zamilujes",
+      "title": "Madeira po levádách: Tři dechberoucí trasy, které si zamiluješ",
+      "excerpt": "Exotický výlet plný pohybu a nádherných výhledů Chceš tip na výlet, který v tobě zanechá nesmazatelnou stopu, nabije tě energií a zároveň prověří tvoje turistické boty? Přenes se s námi na chvíli",
+      "content": "<p>Exotický výlet plný pohybu a nádherných výhledů Chceš tip na výlet, který v tobě zanechá nesmazatelnou stopu, nabije tě energií a zároveň prověří tvoje turistické boty? Přenes se s námi na chvíli na slunnou Madeiru. Tento ostrov věčného jara je doslova rájem pro každého, kdo miluje objevování přírody po vlastních nohou. Zapomeň na nudné ležení u hotelového bazénu – tady se chodí! Unikátní systém zavlažovacích kanálů neboli levád nabízí stovky kilometrů stezek, které vedou těmi nejkrásnějšími kouty ostrova. Ať už vyrážíš sám, s parťákem, nebo celou rodinou, chůze po levádách je neuvěřitelně přístupná. Nečekají tě žádné extrémní výkony, ale čistá radost z pohybu, šumění vodopádů a dechberoucí panoramata. Pojď se…</p><p><a href=\"https://adrenalinerace.eu/madeira-po-levadach-tri-dechberouci-trasy-ktere-si-zamilujes/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2026/10/madeira.jpg",
+      "categories": [
+        "Cestování"
+      ]
+    },
+    {
+      "slug": "kde-konci-pohodli-a-zacina-rust-proc-se-vyplati-vystupovat-z-komfortni-zony-ale-neprepalit-start",
+      "title": "Kde končí pohodlí a začíná růst: Proč se vyplatí vystupovat z komfortní zóny (ale nepřepálit start)",
+      "excerpt": "„Život začíná na konci vaší komfortní zóny.“ Tuhle větu slyšel asi každý, kdo někdy zvažoval první závod, těžší trénink, studenou sprchu nebo změnu životního stylu. Z pohledu psychologie i fyziologie na ní",
+      "content": "<p>„Život začíná na konci vaší komfortní zóny.“ Tuhle větu slyšel asi každý, kdo někdy zvažoval první závod, těžší trénink, studenou sprchu nebo změnu životního stylu. Z pohledu psychologie i fyziologie na ní je velký kus pravdy – ale má také jeden důležitý háček, na který se často zapomíná. Odborný článek publikovaný v magazínu Psychology Today (Why Stepping Outside Your Comfort Zone Promotes Learning) se podíval na to, co se v našem mozku skutečně děje, když opouštíme bezpečí známého prostředí, a kde leží hranice mezi zdravým posunem a zbytečným přetížením. Co je vlastně komfortní zóna a proč nás tak drží zpátky? Komfortní zóna je psychologický prostor, ve kterém známe pravidla, máme…</p><p><a href=\"https://adrenalinerace.eu/kde-konci-pohodli-a-zacina-rust-proc-se-vyplati-vystupovat-z-komfortni-zony-ale-neprepalit-start/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2026/11/nekomfortni-zona.webp",
+      "categories": [
+        "Trénink",
+        "Zdraví a regenerace"
+      ]
+    },
+    {
+      "slug": "vodactvi-svoboda-na-vlnach-a-dobrodruzstvi-pro-kazdeho",
+      "title": "Vodáctví: Svoboda na vlnách a dobrodružství pro každého",
+      "excerpt": "Milovníci přírody, adrenalinu i pohybu si vodáctví zamilují hned po prvním záběru pádlem. Tento sport v sobě snoubí dobrodružství, týmovou spolupráci a krásu české krajiny. Ať už sjíždíte divokou řeku v peřejích,",
+      "content": "<p>Milovníci přírody, adrenalinu i pohybu si vodáctví zamilují hned po prvním záběru pádlem. Tento sport v sobě snoubí dobrodružství, týmovou spolupráci a krásu české krajiny. Ať už sjíždíte divokou řeku v peřejích, nebo se jen líně necháváte unášet proudem s partou přátel, vodáctví je ideální kombinací aktivního odpočinku a silných zážitků. Na rozdíl od mnoha jiných sportů se při vodáctví dostanete tam, kam byste pěšky nebo na kole nedošli, přímo do srdce přírody. Řeky vedou údolími, kolem hradů, vesnic i tábořišť, kde čas plyne pomaleji. Každý úsek řeky má svůj charakter: klidné pasáže jsou ideální pro odpočinek a kochání se krajinou, zatímco peřeje prověří vaše dovednosti a týmovou sehranost. Jedním…</p><p><a href=\"https://adrenalinerace.eu/vodactvi-svoboda-na-vlnach-a-dobrodruzstvi-pro-kazdeho/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/06/11.png",
+      "categories": [
+        "Bezpečnost a sport",
+        "Vše o sportu"
+      ]
+    },
+    {
+      "slug": "magicka-vyprava-bilymi-karpaty-krajem-zitkovskych-bohyni",
+      "title": "Magická výprava Bílými Karpaty - krajem Žítkovských bohyní",
+      "excerpt": "Když se vydáte na túru krajinou, kde žily Žítkovské bohyně, nejde jen o obyčejný přechod hor. Je to výprava, která propojuje divokou přírodu, staré zvyky a špetku tajemna. Přechod Bílých Karpat přes",
+      "content": "<p>Když se vydáte na túru krajinou, kde žily Žítkovské bohyně, nejde jen o obyčejný přechod hor. Je to výprava, která propojuje divokou přírodu, staré zvyky a špetku tajemna. Přechod Bílých Karpat přes Žítkovou, Starý Hrozenkov nebo Mikulčin vrch není jen procházkou mezi kopci, ale je to zážitek, který se hluboko vryje pod kůži. Ideálním výchozím bodem je Starý Hrozenkov nebo Luhačovice, odkud se dá napojit na značené trasy vedoucí hřebenem Bílých Karpat. Těšit se můžete na měkké louky, staré bukové lesy a osamělé salaše, kde to voní senem a tradicí. Samotná Žítková, známá jako domov posledních lidových léčitelek a vědem, tzv. „bohyň“, leží na hřebeni mezi roztroušenými usedlostmi a má…</p><p><a href=\"https://adrenalinerace.eu/magicka-vyprava-bilymi-karpaty-krajem-zitkovskych-bohyni/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/06/18a.png",
+      "categories": [
+        "Vše o chůzi"
+      ]
+    },
+    {
+      "slug": "na-kole-kolem-jezer-u-nemeckeho-bautzenu-tip-na-aktivni-vylet-plny-prirody-a-historie",
+      "title": "Na kole kolem jezer u německého Bautzenu: Tip na aktivní výlet plný přírody a historie",
+      "excerpt": "Pokud hledáte ideální cíl pro jednodenní či víkendový cyklovýlet v krásné přírodě, máme pro vás skvělý tip: okolí saského města Bautzen (česky Budyšín), které leží jen kousek za českými hranicemi. Tato oblast",
+      "content": "<p>Pokud hledáte ideální cíl pro jednodenní či víkendový cyklovýlet v krásné přírodě, máme pro vás skvělý tip: okolí saského města Bautzen (česky Budyšín), které leží jen kousek za českými hranicemi. Tato oblast nabízí nejen historické centrum s bohatou minulostí, ale také skvělé cyklostezky kolem místních jezer, které potěší jak rekreační jezdce, tak sportovně laděné cyklisty. Hlavní atrakcí pro cyklisty je jezero Bautzener Stausee – umělá vodní nádrž severozápadně od města. Kolem něj vede pohodlná cyklotrasa dlouhá přibližně 10 km, která je většinou asfaltová a nenáročná, takže ji zvládnou i rodiny s dětmi nebo méně zkušení jezdci. Pro sportovce je to ideální zahřívací okruh s výhledy na vodní plochu, lesy a…</p><p><a href=\"https://adrenalinerace.eu/na-kole-kolem-jezer-u-nemeckeho-bautzenu-tip-na-aktivni-vylet-plny-prirody-a-historie/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/05/Bautzen-scaled.jpg",
+      "categories": [
+        "Cestování"
+      ]
+    },
+    {
+      "slug": "nejkrasnejsi-vychody-a-zapady-slunce-v-cesku-kam-vyrazit-s-rodinou",
+      "title": "Nejkrásnější východy a západy slunce v Česku: Kam vyrazit s rodinou?",
+      "excerpt": "Slunce a příroda – kombinace, která umí zázraky s naší duší i tělem. Když se k tomu přidá ještě trocha pohybu na čerstvém vzduchu, získáme recept na perfektně strávený den. Vybrali jsme",
+      "content": "<p>Slunce a příroda – kombinace, která umí zázraky s naší duší i tělem. Když se k tomu přidá ještě trocha pohybu na čerstvém vzduchu, získáme recept na perfektně strávený den. Vybrali jsme pro tebe místa v české přírodě, kde západy a východy slunce vezmou dech nejen tobě, ale i tvým nejbližším. Sbalte batohy, vyrazte na kopec a užijte si společný zážitek bez ohledu na to, zda jste zkušení turističtí matadoři, nebo vyhlížíte první společný rodinný výlet. Ranní mlhy nad údolími nebo večerní zlatá hodinka v korunách stromů mají neopakovatelnou atmosféru. Chůze venku je navíc tím nejpřirozenějším pohybem pro každého. Nemusíš hned trhat rekordy ani se pouštět do extrémních výšlapů. Jde…</p><p><a href=\"https://adrenalinerace.eu/nejkrasnejsi-vychody-a-zapady-slunce-v-cesku-kam-vyrazit-s-rodinou/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2026/10/42038891-69c6-466f-8859-f4920b2925ad.jpg",
+      "categories": [
+        "Cestování",
+        "Výbava a sport"
+      ]
+    },
+    {
+      "slug": "novy-klub-adrenaline-race-na-strave-pojdme-spolecne-sbirat-kilometry-trasy-i-chut-do-pohybu",
+      "title": "Nový klub Adrenaline Race na Stravě: Pojďme společně sbírat kilometry, trasy i chuť do pohybu",
+      "excerpt": "Oživujeme Adrenaline Race po více než deseti letech v novém kabátu – a jedním z kroků, jak propojit aktivní lidi v praxi, je náš nový klub na Stravě. Chceme vytvořit místo, kde",
+      "content": "<p>Oživujeme Adrenaline Race po více než deseti letech v novém kabátu – a jedním z kroků, jak propojit aktivní lidi v praxi, je náš nový klub na Stravě. Chceme vytvořit místo, kde se potkávají sportovci, nadšenci do pohybu, trenéři i lidé, kteří si prostě jen chtějí hlídat pravidelnost a sdílet cestu s ostatními. Cesty a trasy: Oblíbené okruhy, tréninkové trasy, výlety i nové tipy na pohyb venku i doma. Pravidelný pohyb: Ať už vyrazíte ven na kolo, běh nebo procházku, nebo si dáte domácí trénink na trenažéru či rotopedu – počítá se každá aktivita, která vás udrží v tempu. Společné výzvy a zkušenosti: Postupně chceme zkoušet komunitní výzvy, sdílet postřehy…</p><p><a href=\"https://adrenalinerace.eu/novy-klub-adrenaline-race-na-strave-pojdme-spolecne-sbirat-kilometry-trasy-i-chut-do-pohybu/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2026/11/strava.webp",
+      "categories": [
+        "Aktuálně"
+      ]
+    },
+    {
+      "slug": "prechod-krkonos-vyzva-ktera-stoji-za-kazdy-krok",
+      "title": "Přechod Krkonoš: Výzva, která stojí za každý krok",
+      "excerpt": "Toužíte zažít horskou výzvu, která není daleko a prověří vaši kondici, nabídne dechberoucí výhledy a zároveň vás odmění nepopsatelným pocitem svobody? Vyrazte na přechod Krkonoš – královny českých hor! Krkonoše nejsou jen",
+      "content": "<p>Toužíte zažít horskou výzvu, která není daleko a prověří vaši kondici, nabídne dechberoucí výhledy a zároveň vás odmění nepopsatelným pocitem svobody? Vyrazte na přechod Krkonoš – královny českých hor! Krkonoše nejsou jen oblíbeným cílem víkendových výletníků, jsou i skvělým hřištěm pro všechny sportovní nadšence, kteří hledají výzvu v přírodě. Přechod hlavního hřebene Krkonoš je jednou z nejkrásnějších tras, kterou můžete v českých horách absolvovat. Vede vás od západu na východ (nebo naopak) a provede krajinou plnou kontrastů - od hlubokých lesů přes subalpínské louky až po drsná skalnatá panoramata. Nejklasičtější varianta přechodu vede z Harrachova do Žacléře, nebo opačně. Celá trasa měří přibližně 80 kilometrů a dá se ujít za…</p><p><a href=\"https://adrenalinerace.eu/prechod-krkonos-vyzva-ktera-stoji-za-kazdy-krok/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/06/karkonosze-4607450_1280.jpg",
+      "categories": [
+        "Cestování",
+        "Vše o chůzi"
+      ]
+    },
+    {
+      "slug": "jak-si-spravne-vybrat-hole-na-nordic-walking",
+      "title": "Jak si správně vybrat hole na nordic walking?",
+      "excerpt": "Nordic walking: sport, který vznikl z potřeby a stal se fenoménem Severská chůze, známá jako nordic walking, má kořeny ve 30. letech 20. století ve Finsku. Původně ji používali běžkaři jako letní",
+      "content": "<p>Nordic walking: sport, který vznikl z potřeby a stal se fenoménem Severská chůze, známá jako nordic walking, má kořeny ve 30. letech 20. století ve Finsku. Původně ji používali běžkaři jako letní tréninkovou metodu, aby si udrželi kondici i mimo zimní sezónu. To, co začalo jako specializovaný trénink, se však během desetiletí proměnilo ve světový fenomén. Od 90. let se nordic walking začal šířit mezi širokou veřejnost – nejprve v severských zemích, později v Německu, Rakousku a Švýcarsku, až se nakonec rozšířil do celé Evropy, včetně České republiky. Dnes ho provozují lidé všech věkových kategorií – od dětí po seniory – a to jak ve městě, tak v přírodě. Ve…</p><p><a href=\"https://adrenalinerace.eu/jak-si-spravne-vybrat-hole-na-nordic-walking/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/06/walking-5357721_1280.jpg",
+      "categories": [
+        "Vše o chůzi",
+        "Výbava a sport"
+      ]
+    },
+    {
+      "slug": "ceska-kanada-vydej-se-po-stopach-divociny",
+      "title": "Česká Kanada: Vydej se po stopách divočiny",
+      "excerpt": "Tato dálková trasa o délce 120 kilometrů, rozdělená do osmi denních etap, vás provede krajinou, která jako by připomínala nádhernou pohlednici z dávných časů. Na pouti z Jindřichova Hradce přes Novou Bystřici,",
+      "content": "<p>Tato dálková trasa o délce 120 kilometrů, rozdělená do osmi denních etap, vás provede krajinou, která jako by připomínala nádhernou pohlednici z dávných časů. Na pouti z Jindřichova Hradce přes Novou Bystřici, Slavonice až do Dačic se před vámi rozvine scenérie malebných vesniček, tajuplných hradů, kostelů a průzračných rybníků. Můžeme slíbit, že se vám bude tajit dech nejen nad krásou přírody, ale i nad bohatou historií tohoto mnohdy drsného kraje. Na stezce se setkáte s místy jako je zřícenina hradu Landštejn, kde se vám naskytne dechberoucí výhled na hluboké lesy nebo archeologické naleziště Pfaffenschlag, které vás vtáhne do středověkých časů. Za zvuku bublajícího Hamerského potoka se můžete zcela ponořit do…</p><p><a href=\"https://adrenalinerace.eu/ceska-kanada-vydej-se-po-stopach-divociny/\">Přečíst celý článek na Adrenaline Race</a></p>",
+      "image": "https://adrenalinerace.eu/wp-content/uploads/2025/08/19.png",
+      "categories": [
+        "Cestování"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "slug": "ar-dev-produkt-1",
+      "sku": "AR-DEV-1",
+      "title": "Turistické hole – test",
+      "category": "Turistika a pochody",
+      "price": 899,
+      "description": "Zkušební produkt pro pěší turistiku."
+    },
+    {
+      "slug": "ar-dev-produkt-2",
+      "sku": "AR-DEV-2",
+      "title": "Kempingová čelovka – test",
+      "category": "Kemping",
+      "price": 399,
+      "description": "Zkušební produkt pro kempování."
+    },
+    {
+      "slug": "ar-dev-produkt-3",
+      "sku": "AR-DEV-3",
+      "title": "Sportovní láhev – test",
+      "category": "Léto a voda",
+      "price": 249,
+      "description": "Zkušební produkt pro výlety i sport."
+    },
+    {
+      "slug": "ar-dev-produkt-4",
+      "sku": "AR-DEV-4",
+      "title": "Běžecká ledvinka – test",
+      "category": "Běh a kondice",
+      "price": 349,
+      "description": "Zkušební produkt pro běh."
+    },
+    {
+      "slug": "ar-dev-produkt-5",
+      "sku": "AR-DEV-5",
+      "title": "Tréninková podložka – test",
+      "category": "Fitness",
+      "price": 499,
+      "description": "Zkušební produkt pro domácí trénink."
+    }
+  ],
+  "menu": {
+    "ze-sveta-sportu": "Live",
+    "udalosti": "Události",
+    "app": "Komunita",
+    "obchod": "Obchod",
+    "premium": "Premium"
+  },
+  "footer": {
+    "partneri": "Partneři",
+    "pro-partnery": "Partnerský program",
+    "kontakty": "Kontakty",
+    "vseobecne-obchodni-podminky": "Obchodní podmínky",
+    "zasady-ochrany-osobnich-udaju": "Ochrana osobních údajů"
+  }
+}
