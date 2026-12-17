@@ -33,4 +33,4 @@ Neaktivní shortcody mají výslovný fallback. Existence shortcodu sama nepotvr
 - [ ] Změř Lighthouse/Core Web Vitals před a po; nepředpokládej zrychlení bez měření.
 
 ## Výsledky kontroly
-Statický kontrolní test balíčků provádí build; PHP a skutečný WordPress smoke test jsou samostatná kontrola v CI/DEV. Bez skutečného běhu WordPressu nepovažuj pilot za nasazený ani produkčně ověřený.
+První CI kontrola PHP syntaxe, JavaScriptu a balíčků prošla. Automatizovaný WordPress smoke test v CI ověřuje čistou instalaci s WooCommerce, opakovaný import, zachování existující stránky, rollback a render titulky. Výsledek druhého CI běhu ověř v Actions. Ani úspěšný smoke test nenahrazuje test skutečných Fresh integrací a mobilu na AR DEV.

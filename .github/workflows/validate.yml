@@ -14,3 +14,44 @@ jobs:
       - run: node --check themes/ar-theme/assets/menu.js
       - run: python3 scripts/build.py && python3 tests/check_packages.py
       - run: git diff --exit-code -- download
+  wordpress-smoke:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: wordpress
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -proot"
+          --health-interval=10s --health-timeout=5s --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mysqli, mbstring, curl, zip
+          tools: wp-cli
+      - name: Install isolated WordPress and WooCommerce
+        run: |
+          WP_DIR="$RUNNER_TEMP/ar-wp"
+          wp core download --path="$WP_DIR"
+          wp config create --path="$WP_DIR" --dbname=wordpress --dbuser=root --dbpass=root --dbhost=127.0.0.1:3306
+          wp config set WP_ENVIRONMENT_TYPE development --path="$WP_DIR"
+          wp core install --path="$WP_DIR" --url=http://127.0.0.1:8080 --title="AR DEV" --admin_user=ar-smoke --admin_password='test-not-production' --admin_email=dev@example.test --skip-email
+          wp plugin install woocommerce --activate --path="$WP_DIR"
+          wp plugin install "$GITHUB_WORKSPACE/download/ar-wordpress-0.1.0-beta.1.zip" --activate --path="$WP_DIR"
+          wp eval-file "$GITHUB_WORKSPACE/tests/wp-smoke.php" --path="$WP_DIR"
+      - name: Render homepage
+        run: |
+          cd "$RUNNER_TEMP/ar-wp"
+          wp server --host=127.0.0.1 --port=8080 > "$RUNNER_TEMP/ar-server.log" 2>&1 &
+          for i in {1..15}; do
+            if curl -fsS http://127.0.0.1:8080/ > "$RUNNER_TEMP/ar-home.html"; then break; fi
+            sleep 2
+          done
+          grep -q 'Pojď s námi' "$RUNNER_TEMP/ar-home.html"
+          grep -q 'Adrenaline Live' "$RUNNER_TEMP/ar-home.html"
+          grep -q 'Výbava pro tvoje dobrodružství' "$RUNNER_TEMP/ar-home.html"
